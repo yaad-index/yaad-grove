@@ -44,7 +44,7 @@ jobs:
           fi
 
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           # Pin the linter version so CI matches the local run (same reasoning as
           # go-version-file above); Dependabot bumps it deliberately.
